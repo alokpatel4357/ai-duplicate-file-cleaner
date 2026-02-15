@@ -1,0 +1,6 @@
+venv/
+duplicate_report.csv
+.ai_trash/
+__pycache__/
+*.pyc
+.DS_Store
